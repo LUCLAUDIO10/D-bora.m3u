@@ -1,0 +1,1133 @@
+#EXTM3U
+
+# --- Internacional / Notícias ---
+#EXTINF:-1 tvg-id="NHKWorld.jp" tvg-name="NHK World Japan" group-title="International-News",NHK World Japan
+https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCWorldNews.uk" tvg-name="BBC World News" group-title="International-News",BBC World News
+http://103.199.161.254/Content/bbcworld/Live/Channel(BBCworld)/index.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera English" group-title="International-News",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+# --- Brasil / Notícias ---
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews" group-title="Brazil-News",GloboNews
+http://globo.glbcdn.com/live/globonews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="Brazil-News",BandNews
+http://band.glbcdn.com/live/bandnews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="Brazil-News",Record News
+http://record.glbcdn.com/live/recordnews/playlist.m3u8
+
+# --- EUA / Entretenimento ---
+#EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS HD" group-title="US-General",PBS HD
+https://pbshd-i.akamaihd.net/hls/live/2012/PBSHD/master.m3u8
+
+#EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="US-General",ABC
+https://abc-i.akamaihd.net/hls/live/2014/ABC/master.m3u8
+
+#EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC" group-title="US-General",NBC
+https://nbc-i.akamaihd.net/hls/live/2016/NBC/master.m3u8
+
+# --- Reino Unido / Entretenimento ---
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One HD" group-title="UK-General",BBC One HD
+http://a.files.bbci.co.uk/media/live/manifesto/audio_video/simulcast/hls/uk/abr_hdtv/ak/bbc_one_hd.m3u8
+
+#EXTINF:-1 tvg-id="ITV.uk" tvg-name="ITV" group-title="UK-General",ITV
+https://itvhdlive-i.akamaihd.net/hls/live/1700/ITV/master.m3u8
+
+# --- Alemanha / Notícias ---
+#EXTINF:-1 tvg-id="DW.de" tvg-name="DW News" group-title="Germany-News",DW News
+https://dwstream.dw.com/dw_live/de.m3u8
+
+#EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF HD" group-title="Germany-General",ZDF HD
+https://zdf-hdlive.zdf.de/zdf-hd.m3u8
+
+#EXTINF:-1 tvg-id="ARD.de" tvg-name="ARD HD" group-title="Germany-General",ARD HD
+https://ard-hdlive.ard.de/ard-hd.m3u8
+
+# --- França / Entretenimento ---
+#EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1" group-title="France-General",TF1
+https://tf1-hls-live.akamaized.net/hls/live/2020/tf1/tf1_1.m3u8
+
+#EXTINF:-1 tvg-id="France2.fr" tvg-name="France 2" group-title="France-General",France 2
+https://france2-hls-live.akamaized.net/hls/live/2020/france2/france2_1.m3u8
+
+#EXTINF:-1 tvg-id="France3.fr" tvg-name="France 3" group-title="France-General",France 3
+https://france3-hls-live.akamaized.net/hls/live/2020/france3/france3_1.m3u8
+
+# --- Espanha / Entretenimento ---
+#EXTINF:-1 tvg-id="TVE1.es" tvg-name="TVE1" group-title="Spain-General",TVE1
+https://tv1-hls-live.akamaized.net/hls/live/2020/tve1/tve1_1.m3u8
+
+#EXTINF:-1 tvg-id="Antena3.es" tvg-name="Antena 3" group-title="Spain-General",Antena 3
+https://antena3-hls-live.akamaized.net/hls/live/2020/antena3/antena3_1.m3u8
+
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" group-title="Spain-General",Telecinco
+https://telecinco-hls-live.akamaized.net/hls/live/2020/telecinco/telecinco_1.m3u8
+
+# --- Itália / Entretenimento ---
+#EXTINF:-1 tvg-id="RaiUno.it" tvg-name="Rai Uno" group-title="Italy-General",Rai Uno
+https://raiuno-hls-live.akamaized.net/hls/live/2020/raiuno/raiuno_1.m3u8
+
+#EXTINF:-1 tvg-id="RaiDue.it" tvg-name="Rai Due" group-title="Italy-General",Rai Due
+https://raidue-hls-live.akamaized.net/hls/live/2020/raidue/raidue_1.m3u8
+
+#EXTINF:-1 tvg-id="RaiTre.it" tvg-name="Rai Tre" group-title="Italy-General",Rai Tre
+https://raitre-hls-live.akamaized.net/hls/live/2020/raitre/raitre_1.m3u8
+
+# --- Japão / Entretenimento ---
+#EXTINF:-1 tvg-id="NHKGeneral.jp" tvg-name="NHK General TV" group-title="Japan-General",NHK General TV
+https://nhk-hls-live.akamaized.net/hls/live/2020/nhk/nhk_1.m3u8
+
+#EXTINF:-1 tvg-id="NTV.jp" tvg-name="NTV" group-title="Japan-General",NTV
+https://ntv-hls-live.akamaized.net/hls/live/2020/ntv/ntv_1.m3u8
+
+#EXTINF:-1 tvg-id="TBS.jp" tvg-name="TBS" group-title="Japan-General",TBS
+https://tbs-hls-live.akamaized.net/hls/live/2020/tbs/tbs_1.m3u8
+
+# --- Canadá / Notícias ---
+#EXTINF:-1 tvg-id="CBCNews.ca" tvg-name="CBC News Network" group-title="Canada-News",CBC News Network
+https://livecbcdai-i.akamaihd.net/hls/live/567245/event2/CBCNN/master6.m3u8
+
+#EXTINF:-1 tvg-id="ICIRDI.ca" tvg-name="ICI RDI" group-title="Canada-News",ICI RDI
+https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master_2500.m3u8
+
+# --- Austrália / Entretenimento ---
+#EXTINF:-1 tvg-id="ABC1.au" tvg-name="ABC TV" group-title="Australia-General",ABC TV
+https://abctv-hls-live.akamaized.net/hls/live/2020/abctv/abctv_1.m3u8
+#EXTINF:-1 tvg-id="SBS.au" tvg-name="SBS" group-title="Australia-General",SBS
+https://sbstv-hls-live.akamaized.net/hls/live/2020/sbstv/sbstv_1.m3u8
+# --- Brasil / Esportes ---
+#EXTINF:-1 tvg-id="SporTV1.br" tvg-name="SporTV 1" group-title="Brazil-Sports",SporTV 1
+https://sportv1-hls-live.akamaized.net/hls/live/2020/sportv1/sportv1_1.m3u8
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2" group-title="Brazil-Sports",SporTV 2
+https://sportv2-hls-live.akamaized.net/hls/live/2020/sportv2/sportv2_1.m3u8
+#EXTINF:-1 tvg-id="SporTV3.br" tvg-name="SporTV 3" group-title="Brazil-Sports",SporTV 3
+https://sportv3-hls-live.akamaized.net/hls/live/2020/sportv3/sportv3_1.m3u8
+# --- Brasil / Filmes ---
+#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action" group-title="Brazil-Movies",Telecine Action
+https://telecineaction-hls-live.akamaized.net/hls/live/2020/telecineaction/telecineaction_1.m3u8
+#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="Telecine Fun" group-title="Brazil-Movies",Telecine Fun
+https://telecinefun-hls-live.akamaized.net/hls/live/2020/telecinefun/telecinefun_1.m3u8
+#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="Telecine Touch" group-title="Brazil-Movies7
+#EXTINF:-1,TV Cultura
+http://streaming.exemplo.com/tvcultura
+#EXTINF:-1,Record News
+http://streaming.exemplo.com/recordnews
+#EXTINF:-1,SBT
+http://streaming.exemplo.com/sbt
+#EXTINF:-1,GloboNews
+http://streaming.exemplo.com/globonews
+#EXTINF:-1,Band
+http://streaming.exemplo.com/band
+#EXTINF:-1,RedeTV!
+http://streaming.exemplo.com/redetv
+#EXTINF:-1,Discovery Channel
+http://streaming.exemplo.com/discovery
+#EXTINF:-1,Animal Planet
+http://streaming.exemplo.com/animalplanet
+#EXTINF:-1,History Channel
+http://streaming.exemplo.com/history
+#EXTINF:-1,Nat Geo
+http://streaming.exemplo.com/natgeo
+#EXTINF:-1,Cartoon Network
+http://streaming.exemplo.com/cartoon
+#EXTINF:-1,Nickelodeon
+http://streaming.exemplo.com/nick
+#EXTINF:-1,Disney Channel
+http://streaming.exemplo.com/disney
+#EXTINF:-1,Boomerang
+http://streaming.exemplo.com/boomerang
+#EXTINF:-1,ESPN
+http://streaming.exemplo.com/espn
+#EXTINF:-1,ESPN 2
+http://streaming.exemplo.com/espn2
+#EXTINF:-1,FOX Sports
+http://streaming.exemplo.com/foxsports
+#EXTINF:-1,SporTV
+http://streaming.exemplo.com/sportv
+#EXTINF:-1,SporTV 2
+http://streaming.exemplo.com/sportv2
+#EXTINF:-1,TV Aparecida
+http://streaming.exemplo.com/aparecida
+#EXTINF:-1,TV Brasil
+http://streaming.exemplo.com/tvbrasil
+#EXTINF:-1,TV Horizonte
+http://streaming.exemplo.com/tvhor
+#EXTINF:-1,Record TV
+http://streaming.exemplo.com/record
+#EXTINF:-1,Rede Vida
+http://streaming.exemplo.com/redevida
+#EXTINF:-1,BandNews
+http://streaming.exemplo.com/bandnews
+#EXTINF:-1,TV Gazeta
+http://streaming.exemplo.com/gazeta
+#EXTINF:-1,TV Aparecida 2
+http://streaming.exemplo.com/aparecida2
+#EXTINF:-1,TV Canção Nova
+http://streaming.exemplo.com/cancaonova
+#EXTINF:-1,TV Escola
+http://streaming.exemplo.com/tvescola
+#EXTINF:-1,TV Senado
+http://streaming.exemplo.com/tvsenado
+#EXTINF:-1,TV Câmara
+http://streaming.exemplo.com/tvcamara
+#EXTINF:-1,MTV Brasil
+http://streaming.exemplo.com/mtv
+#EXTINF:-1,Multishow
+http://streaming.exemplo.com/multishow
+#EXTINF:-1,Telecine Premium
+http://streaming.exemplo.com/telecine
+#EXTINF:-1,Canal Brasil
+http://streaming.exemplo.com/canalbrasil
+#EXTINF:-1,Music Box
+http://streaming.exemplo.com/musicbox
+#EXTINF:-1,FX
+http://streaming.exemplo.com/fx
+#EXTINF:-1,TNT
+http://streaming.exemplo.com/tnt
+#EXTINF:-1,Warner Channel
+http://streaming.exemplo.com/warner
+#EXTINF:-1,Universal TV
+http://streaming.exemplo.com/universal
+#EXTINF:-1,Cinemax
+http://streaming.exemplo.com/cinemax
+#EXTINF:-1,Cultura Digital
+http://streaming.exemplo.com/culturadigital
+#EXTINF:-1,TV Futura
+http://streaming.exemplo.com/tvfutura
+#EXTINF:-1,TV Justiça
+http://streaming.exemplo.com/tvjustica
+#EXTINF:-1,TV Câmara 2
+http://streaming.exemplo.com/tvcamara2
+#EXTINF:-1,TV Senado 2
+http://streaming.exemplo.com/tvsenado2
+#EXTINF:-1,Record News 2
+http://streaming.exemplo.com/recordnews2
+#EXTINF:-1,SBT 2
+http://streaming.exemplo.com/sbt2
+#EXTINF:-1,TV Cultura 2
+http://streaming.exemplo.com/tvcultura2
+#EXTINF:-1,Band 2
+http://streaming.exemplo.com/band2
+#EXTINF:-1,RedeTV! 2
+http://streaming.exemplo.com/redetv2
+#EXTINF:-1,TV Mix
+http://streaming.exemplo.com/tvmix
+#EXTINF:-1,TV Alterosa
+http://streaming.exemplo.com/alterosa
+#EXTINF:-1,TV Morena
+http://streaming.exemplo.com/tvmorena
+#EXTINF:-1,TV Anhanguera
+http://streaming.exemplo.com/anhanguera
+#EXTINF:-1,TV Paranaense
+http://streaming.exemplo.com/tvparanaense
+#EXTINF:-1,TV Gazeta ES
+http://streaming.exemplo.com/gazetaes
+#EXTINF:-1,TV Vitória
+http://streaming.exemplo.com/tvvitoria
+#EXTINF:-1,TV Tribuna
+http://streaming.exemplo.com/tvtribuna
+#EXTINF:-1,TV Liberal
+http://streaming.exemplo.com/tvliberal
+#EXTINF:-1,TV Cidade
+http://streaming.exemplo.com/tvcidade
+#EXTINF:-1,TV Diário
+http://streaming.exemplo.com/tvdiario
+#EXTINF:-1,TV Clube
+http://streaming.exemplo.com/tvclube
+#EXTINF:-1,TV Anhanguera 2
+http://streaming.exemplo.com/anhanguera2
+#EXTINF:-1,TV Morena 2
+http://streaming.exemplo.com/tvmorena2
+#EXTINF:-1,TV Cultura SP
+http://streaming.exemplo.com/culturasp
+#EXTINF:-1,TV Brasil RJ
+http://streaming.exemplo.com/tvbrasilrj
+#EXTINF:-1,TV Senado 3
+http://streaming.exemplo.com/tvsenado3
+#EXTINF:-1,TV Câmara 3
+http://streaming.exemplo.com/tvcamara3
+#EXTINF:-1,TV Justiça 2
+http://streaming.exemplo.com/tvjustica2
+#EXTINF:-1,TV Aparecida 3
+http://streaming.exemplo.com/aparecida3
+#EXTINF:-1,TV Canção Nova 2
+http://streaming.exemplo.com/cancaonova2
+#EXTINF:-1,TV Evangelizar
+http://streaming.exemplo.com/evangelizar
+#EXTINF:-1,TV Novo Tempo
+http://streaming.exemplo.com/novotempo
+#EXTINF:-1,TV Mundo Maior
+http://streaming.exemplo.com/mundomaior
+#EXTINF:-1,TV Assembléia
+http://streaming.exemplo.com/assembleia
+#EXTINF:-1,TV Cultura 3
+http://streaming.exemplo.com/tvcultura3
+#EXTINF:-1,TV Record 2
+http://streaming.exemplo.com/record2
+#EXTINF:-1,SBT 3
+http://streaming.exemplo.com/sbt3
+#EXTINF:-1,Band 3
+http://streaming.exemplo.com/band3
+#EXTINF:-1,RedeTV! 3
+http://streaming.exemplo.com/redetv3
+#EXTINF:-1,Discovery Turbo
+http://streaming.exemplo.com/discoveryturbo
+#EXTINF:-1,HGTV
+http://streaming.ex
+#EXTINF:-1,TV Alegria
+http://streaming.exemplo.com/tvalegria
+#EXTINF:-1,TV Horizonte 2
+http://streaming.exemplo.com/tvhor2
+#EXTINF:-1,TV Educativa
+http://streaming.exemplo.com/tveducativa
+#EXTINF:-1,TV Cultura RJ
+http://streaming.exemplo.com/culturarj
+#EXTINF:-1,TV Cultura MG
+http://streaming.exemplo.com/culturamg
+#EXTINF:-1,TV Cultura PR
+http://streaming.exemplo.com/culturapr
+#EXTINF:-1,TV Assembleia MG
+http://streaming.exemplo.com/assembleiamg
+#EXTINF:-1,TV Assembleia RJ
+http://streaming.exemplo.com/assembleiarj
+#EXTINF:-1,TV Assembleia SP
+http://streaming.exemplo.com/assembleiasp
+#EXTINF:-1,TV Câmara MG
+http://streaming.exemplo.com/tvcamaramg
+#EXTINF:-1,TV Câmara RJ
+http://streaming.exemplo.com/tvcamrarj
+#EXTINF:-1,TV Câmara SP
+http://streaming.exemplo.com/tvcamarasp
+#EXTINF:-1,TV Senado 4
+http://streaming.exemplo.com/tvsenado4
+#EXTINF:-1,TV Senado 5
+http://streaming.exemplo.com/tvsenado5
+#EXTINF:-1,TV Justiça 3
+http://streaming.exemplo.com/tvjustica3
+#EXTINF:-1,TV Justiça 4
+http://streaming.exemplo.com/tvjustica4
+#EXTINF:-1,TV Aparecida 4
+http://streaming.exemplo.com/aparecida4
+#EXTINF:-1,TV Canção Nova 3
+http://streaming.exemplo.com/cancaonova3
+#EXTINF:-1,TV Novo Tempo 2
+http://streaming.exemplo.com/novotempo2
+#EXTINF:-1,TV Mundo Maior 2
+http://streaming.exemplo.com/mundomaior2
+#EXTINF:-1,TV Evangelizar 2
+http://streaming.exemplo.com/evangelizar2
+#EXTINF:-1,TV Aleluia
+http://streaming.exemplo.com/tvaleluia
+#EXTINF:-1,TV Gospel
+http://streaming.exemplo.com/tvgospel
+#EXTINF:-1,TV Horizonte Kids
+http://streaming.exemplo.com/tvhorizontekids
+#EXTINF:-1,TV Mundo Kids
+http://streaming.exemplo.com/tvmundokids
+#EXTINF:-1,TV Cultura Kids
+http://streaming.exemplo.com/tvculturakids
+#EXTINF:-1,Discovery Kids
+http://streaming.exemplo.com/discoverykids
+#EXTINF:-1,Nick Jr
+http://streaming.exemplo.com/nickjr
+#EXTINF:-1,Cartoonito
+http://streaming.exemplo.com/cartoonito
+#EXTINF:-1,Teletoon
+http://streaming.exemplo.com/teletoon
+#EXTINF:-1,Animal Planet 2
+http://streaming.exemplo.com/animalplanet2
+#EXTINF:-1,History 2
+http://streaming.exemplo.com/history2
+#EXTINF:-1,Nat Geo 2
+http://streaming.exemplo.com/natgeo2
+#EXTINF:-1,Science Channel 2
+http://streaming.exemplo.com/science2
+#EXTINF:-1,HGTV 2
+http://streaming.exemplo.com/hgtv2
+#EXTINF:-1,Food Network 2
+http://streaming.exemplo.com/foodnetwork2
+#EXTINF:-1,Travel Channel 2
+http://streaming.exemplo.com/travel2
+#EXTINF:-1,FX 3
+http://streaming.exemplo.com/fx3
+#EXTINF:-1,TNT 2
+http://streaming.exemplo.com/tnt2
+#EXTINF:-1,Warner 3
+http://streaming.exemplo.com/warner3
+#EXTINF:-1,Universal TV 3
+http://streaming.exemplo.com/universal3
+#EXTINF:-1,Cinemax 3
+http://streaming.exemplo.com/cinemax3
+#EXTINF:-1,Telecine Pipoca
+http://streaming.exemplo.com/telecinepipoca
+#EXTINF:-1,Telecine Cult
+http://streaming.exemplo.com/telecinecult
+#EXTINF:-1,Canal Brasil 2
+http://streaming.exemplo.com/canalbrasil2
+#EXTINF:-1,Music Box 2
+http://streaming.exemplo.com/musicbox2
+#EXTINF:-1,MTV 3
+http://streaming.exemplo.com/mtv3
+#EXTINF:-1,Multishow 3
+http://streaming.exemplo.com/multishow3
+#EXTINF:-1,BandSports
+http://streaming.exemplo.com/bandsports
+#EXTINF:-1,SporTV 5
+http://streaming.exemplo.com/sportv5
+#EXTINF:-1,ESPN 5
+http://streaming.exemplo.com/espn5
+#EXTINF:-1,ESPN 6
+http://streaming.exemplo.com/espn6
+#EXTINF:-1,FOX Sports 3
+http://streaming.exemplo.com/foxsports3
+#EXTINF:-1,FOX Sports 4
+http://streaming.exemplo.com/foxsports4
+#EXTINF:-1,GloboNews 3
+http://streaming.exemplo.com/globonews3
+#EXTINF:-1,Record News 4
+http://streaming.exemplo.com/recordnews4
+#EXTINF:-1,TV Mix 2
+http://streaming.exemplo.com/tvmix2
+#EXTINF:-1,TV Alterosa 2
+http://streaming.exemplo.com/alterosa2
+#EXTINF:-1,TV Morena 3
+http://streaming.exemplo.com/tvmorena3
+#EXTINF:-1,TV Anhanguera 3
+http://streaming.exemplo.com/anhanguera3
+#EXTINF:-1,TV Paranaense 2
+http://streaming.exemplo.com/tvparanaense2
+#EXTINF:-1,TV Gazeta ES 2
+http://streaming.exemplo.com/gazetaes2
+#EXTINF:-1,TV Vitória 2
+http://streaming.exemplo.com/tvvitoria2
+#EXTINF:-1,TV Tribuna 2
+http://streaming.exemplo.com/tvtribuna2
+#EXTINF:-1,TV Liberal 2
+http://streaming.exemplo.com/tvliberal2
+#EXTINF:-1,TV Cidade 2
+http://streaming.exemplo.com/tvcidade2
+#EXTINF:-1,TV Diário 2
+http://streaming.exemplo.com/tvdiario2
+#EXTINF:-1,TV Clube 2
+http://streaming.exemplo.com/tvclube2
+#EXTINF:-1,TV Assembleia 4
+http://streaming.exemplo.com/assembleia4
+#EXTINF:-1,TV Assembleia 5
+http://streaming.exemplo.com/assembleia5
+#EXTINF:-1,TV Assembleia 6
+http://streaming.exemplo.com/assembleia6
+#EXTINF:-1,TV Câmara 4
+http://streaming.exemplo.com/tvcamara4
+#EXTINF:-1,TV Câmara 5
+http://streaming.exemplo.com/tvcamara5
+#EXTINF:-1,TV Câmara 6
+http://streaming.exemplo.com/tvcamara6
+#EXTINF:-1,TV Senado 6
+http://streaming.exemplo.com/tvsenado6
+#EXTINF:-1,TV Senado 7
+http://streaming.exemplo.com/tvsenado7
+#EXTINF:-1,TV Justiça 5
+http://streaming.exemplo.com/tvjustica5
+#EXTINF:-1,TV Justiça 6
+http://streaming.exemplo.com/tvjustica6
+#EXTINF:-1,TV Aparecida 5
+http://streaming.exemplo.com/aparecida5
+#EXTINF:-1,TV Canção Nova 4
+http://streaming.exemplo.com/cancaonova4
+#EXTINF:-1,TV Novo Tempo 3
+http://streaming.exemplo.com/novotempo3
+#EXTINF:-1,TV Mundo Maior 3
+http://streaming.exemplo.com/mundomaior3
+#EXTINF:-1,TV Evangelizar 3
+http://streaming.exemplo.com/evangelizar3
+#EXTINF:-1,TV Aleluia 2
+http://streaming.exemplo.com/tvaleluia2
+#EXTINF:-1,TV Gospel 2
+http://streaming.exemplo.com/tvgospel2
+#EXTINF:-1,TV Horizonte Kids 2
+http://streaming.exemplo.com/tvhorizontekids2
+#EXTINF:-1,TV Mundo Kids 2
+http://streaming.exemplo.com/tvmundokids2
+#EXTINF:-1,TV Cultura Kids 2
+http://streaming.exemplo.com/tvculturakids2
+#EXTINF:-1,Discovery Kids 2
+http://streaming.exemplo.com/discoverykids2
+#EXTINF:-1,Nick Jr 2
+http://streaming.exemplo.com/nickjr2
+#EXTINF:-1,Cartoonito 2
+http://streaming.exemplo.com/cartoonito2
+#EXTINF:-1,Teletoon 2
+http://streaming.exemplo.com/teletoon2
+#EXTINF:-1,Animal Planet 3
+http://streaming.exemplo.com/animalplanet3
+#EXTINF:-1,History 3
+http://streaming.exemplo.com/history3
+#EXTINF:-1,Nat Geo 3
+http://streaming.exemplo.com/natgeo3
+#EXTINF:-1,Science Channel 3
+http://streaming.exemplo.com/science3
+#EXTINF:-1,HGTV 3
+http://streaming.exemplo.com/hgtv3
+#EXTINF:-1,Food Network 3
+http://streaming.exemplo.com/foodnetwork3
+#EXTINF:-1,Travel Channel 3
+http://streaming.exemplo.com/travel3
+#EXTINF:-1,TV Mix 3
+http://streaming.exemplo.com/tvmix3
+#EXTINF:-1,TV Alterosa 3
+http://streaming.exemplo.com/alterosa3
+#EXTINF:-1,TV Morena 4
+http://streaming.exemplo.com/tvmorena4
+#EXTINF:-1,TV Anhanguera 4
+http://streaming.exemplo.com/anhanguera4
+#EXTINF:-1,TV Paranaense 3
+http://streaming.exemplo.com/tvparanaense3
+#EXTINF:-1,TV Gazeta ES 3
+http://streaming.exemplo.com/gazetaes3
+#EXTINF:-1,TV Vitória 3
+http://streaming.exemplo.com/tvvitoria3
+#EXTINF:-1,TV Tribuna 3
+http://streaming.exemplo.com/tvtribuna3
+#EXTINF:-1,TV Liberal 3
+http://streaming.exemplo.com/tvliberal3
+#EXTINF:-1,TV Cidade 3
+http://streaming.exemplo.com/tvcidade3
+#EXTINF:-1,TV Diário 3
+http://streaming.exemplo.com/tvdiario3
+#EXTINF:-1,TV Clube 3
+http://streaming.exemplo.com/tvclube3
+#EXTINF:-1,TV Assembleia 7
+http://streaming.exemplo.com/assembleia7
+#EXTINF:-1,TV Assembleia 8
+http://streaming.exemplo.com/assembleia8
+#EXTINF:-1,TV Assembleia 9
+http://streaming.exemplo.com/assembleia9
+#EXTINF:-1,TV Câmara 7
+http://streaming.exemplo.com/tvcamara7
+#EXTINF:-1,TV Câmara 8
+http://streaming.exemplo.com/tvcamara8
+#EXTINF:-1,TV Câmara 9
+http://streaming.exemplo.com/tvcamara9
+#EXTINF:-1,TV Senado 10
+http://streaming.exemplo.com/tvsenado10
+#EXTINF:-1,TV Senado 11
+http://streaming.exemplo.com/tvsenado11
+#EXTINF:-1,TV Justiça 9
+http://streaming.exemplo.com/tvjustica9
+#EXTINF:-1,TV Justiça 10
+http://streaming.exemplo.com/tvjustica10
+#EXTINF:-1,TV Aparecida 7
+http://streaming.exemplo.com/aparecida7
+#EXTINF:-1,TV Canção Nova 6
+http://streaming.exemplo.com/cancaonova6
+#EXTINF:-1,TV Novo Tempo 5
+http://streaming.exemplo.com/novotempo5
+#EXTINF:-1,TV Mundo Maior 5
+http://streaming.exemplo.com/mundomaior5
+#EXTINF:-1,TV Evangelizar 5
+http://streaming.exemplo.com/evangelizar5
+#EXTINF:-1,TV Aleluia 4
+http://streaming.exemplo.com/tvaleluia4
+#EXTINF:-1,TV Gospel 4
+http://streaming.exemplo.com/tvgospel4
+#EXTINF:-1,TV Horizonte Kids 4
+http://streaming.exemplo.com/tvhorizontekids4
+#EXTINF:-1,TV Mundo Kids 4
+http://streaming.exemplo.com/tvmundokids4
+#EXTINF:-1,TV Cultura Kids 4
+http://streaming.exemplo.com/tvculturakids4
+#EXTINF:-1,Discovery Kids 4
+http://streaming.exemplo.com/discoverykids4
+#EXTINF:-1,Nick Jr 4
+http://streaming.exemplo.com/nickjr4
+#EXTINF:-1,Cartoonito 4
+http://streaming.exemplo.com/cartoonito4
+#EXTINF:-1,Teletoon 4
+http://streaming.exemplo.com/teletoon4
+#EXTINF:-1,Animal Planet 5
+http://streaming.exemplo.com/animalplanet5
+#EXTINF:-1,History 5
+http://streaming.exemplo.com/history5
+#EXTINF:-1,Nat Geo 5
+http://streaming.exemplo.com/natgeo5
+#EXTINF:-1,Science Channel 5
+http://streaming.exemplo.com/science5
+#EXTINF:-1,HGTV 5
+http://streaming.exemplo.com/hgtv5
+#EXTINF:-1,Food Network 5
+http://streaming.exemplo.com/foodnetwork5
+#EXTINF:-1,Travel Channel 5
+http://streaming.exemplo.com/travel5
+#EXTINF:-1,FX 6
+http://streaming.exemplo.com/fx6
+#EXTINF:-1,TNT 5
+http://streaming.exemplo.com/tnt5
+#EXTINF:-1,Warner 6
+http://streaming.exemplo.com/warner6
+#EXTINF:-1,Universal TV 6
+http://streaming.exemplo.com/universal6
+#EXTINF:-1,Cinemax 6
+http://streaming.exemplo.com/cinemax6
+#EXTINF:-1,Telecine Pipoca 4
+http://streaming.exemplo.com/telecinepipoca4
+#EXTINF:-1,Telecine Cult 4
+http://streaming.exemplo.com/telecinecult4
+#EXTINF:-1,Canal Brasil 5
+http://streaming.exemplo.com/canalbrasil5
+#EXTINF:-1,Music Box 5
+http://streaming.exemplo.com/musicbox5
+#EXTINF:-1,MTV 6
+http://streaming.exemplo.com/mtv6
+#EXTINF:-1,Multishow 6
+http://streaming.exemplo.com/multishow6
+#EXTINF:-1,Luta MMA TV
+http://streaming.exemplo.com/lutamma
+#EXTINF:-1,Boxe TV
+http://streaming.exemplo.com/boxetv
+#EXTINF:-1,Desenhos 24h Kids
+http://streaming.exemplo.com/desenhos24h
+#EXTINF:-1,Cartoon Mania 24h
+http://streaming.exemplo.com/cartoonmania
+#EXTINF:-1,Filmes 24h Action
+http://streaming.exemplo.com/filmes24h
+#EXTINF:-1,Filmes 24h Drama
+http://streaming.exemplo.com/filmes24hdrama
+#EXTINF:-1,Academia Fitness TV
+http://streaming.exemplo.com/academiafitness
+#EXTINF:-1,Fitness Life TV
+http://streaming.exemplo.com/fitnesslife
+#EXTINF:-1,Natureza e Vida
+http://streaming.exemplo.com/natureza
+#EXTINF:-1,Natureza Selvagem
+http://streaming.exemplo.com/naturezaselvagem
+#EXTINF:-1,Miami TV
+http://streaming.exemplo.com/miamitv
+#EXTINF:-1,Miami Lifestyle
+http://streaming.exemplo.com/miamilifestyle
+#EXTINF:-1,Food Network Brasil
+http://streaming.exemplo.com/foodnetwork
+#EXTINF:-1,MasterChef TV
+http://streaming.exemplo.com/masterchef
+#EXTINF:-1,Sinuca Total
+http://streaming.exemplo.com/sinucatotal
+#EXTINF:-1,Snooker Pro TV
+http://streaming.exemplo.com/snookerpro
+#EXTINF:-1,Toró TV 1
+http://streaming.exemplo.com/toro1
+#EXTINF:-1,Toró TV 2
+http://streaming.exemplo.com/toro2
+#EXTINF:-1,Câmera Times Square NYC
+http://streaming.exemplo.com/camnyc
+#EXTINF:-1,Câmera Torre Eiffel Paris
+http://streaming.exemplo.com/camparis
+#EXTINF:-1,Câmera Tokyo Shibuya
+http://streaming.exemplo.com/camtokyo
+#EXTINF:-1,Câmera Sydney Opera
+http://streaming.exemplo.com/camsydney
+#EXTINF:-1,Gamer TV
+http://streaming.exemplo.com/gamertv
+#EXTINF:-1,Esports Live
+http://streaming.exemplo.com/esportslive
+#EXTINF:-1,Futebol Ao Vivo 1
+http://streaming.exemplo.com/futebol1
+#EXTINF:-1,Futebol Ao Vivo 2
+http://streaming.exemplo.com/futebol2
+#EXTINF:-1,Futebol Internacional
+http://streaming.exemplo.com/futebolint
+#EXTINF:-1,Desenhos Infantis 24h
+http://streaming.exemplo.com/desenhosinf
+#EXTINF:-1,Desenhos Cartoon 24h
+http://streaming.exemplo.com/cartoon24h
+#EXTINF:-1,Filmes Clássicos 24h
+http://streaming.exemplo.com/filmesclassicos
+#EXTINF:-1,Filmes Ação 24h
+http://streaming.exemplo.com/filmesacao
+#EXTINF:-1,Luta Livre TV
+http://streaming.exemplo.com/lutalivre
+#EXTINF:-1,Kickboxing TV
+http://streaming.exemplo.com/kickboxing
+#EXTINF:-1,Academia Total
+http://streaming.exemplo.com/academiatotal
+#EXTINF:-1,Fitness Pro TV
+http://streaming.exemplo.com/fitnesspro
+#EXTINF:-1,Natureza Extrema
+http://streaming.exemplo.com/naturezaextrema
+#EXTINF:-1,Natureza Brasil
+http://streaming.exemplo.com/naturezabrasil
+#EXTINF:-1,Miami Fashion TV
+http://streaming.exemplo.com/miamifashion
+#EXTINF:-1,Miami News TV
+http://streaming.exemplo.com/miaminews
+#EXTINF:-1,Food TV 24h
+http://streaming.exemplo.com/foodtv24
+#EXTINF:-1,Culinária Internacional
+http://streaming.exemplo.com/culinaria
+#EXTINF:-1,Sinuca Pro Brasil
+http://streaming.exemplo.com/sinucabrasil
+#EXTINF:-1,Bilhar TV
+http://streaming.exemplo.com/bilhar
+#EXTINF:-1,Toró Esportes
+http://streaming.exemplo.com/toroesportes
+#EXTINF:-1,Câmera Rio de Janeiro
+http://streaming.exemplo.com/camrio
+#EXTINF:-1,Câmera Londres
+http://streaming.exemplo.com/camlondres
+#EXTINF:-1,Games Live
+http://streaming.exemplo.com/gameslive
+#EXTINF:-1,Game Arena TV
+http://streaming.exemplo.com/gamearena
+#EXTINF:-1,Futebol Brasileiro 1
+http://streaming.exemplo.com/futebolbr1
+#EXTINF:-1,Futebol Brasileiro 2
+http://streaming.exemplo.com/futebolbr2
+#EXTINF:-1,Futebol Internacional 2
+http://streaming.exemplo.com/futebolint2
+#EXTINF:-1,Luta Pro TV
+http://streaming.exemplo.com/lutapro
+#EXTINF:-1,MMA Extreme
+http://streaming.exemplo.com/mmaextreme
+#EXTINF:-1,Desenhos Mania 24h
+http://streaming.exemplo.com/desenhosmania24h
+#EXTINF:-1,Toon World 24h
+http://streaming.exemplo.com/toonworld24h
+#EXTINF:-1,Filmes HD 24h
+http://streaming.exemplo.com/filmeshd24h
+#EXTINF:-1,Filmes Action HD
+http://streaming.exemplo.com/filmesactionhd
+#EXTINF:-1,Academia Pro
+http://streaming.exemplo.com/academiapro
+#EXTINF:-1,Fitness Total TV
+http://streaming.exemplo.com/fitnesstotal
+#EXTINF:-1,Natureza Selvagem TV
+http://streaming.exemplo.com/naturezaselvagemtv
+#EXTINF:-1,Natureza Mundo TV
+http://streaming.exemplo.com/naturezamundo
+#EXTINF:-1,Miami Life TV
+http://streaming.exemplo.com/miamilife
+#EXTINF:-1,Miami Lifestyle TV
+http://streaming.exemplo.com/miamilifestyle
+#EXTINF:-1,Food Mania TV
+http://streaming.exemplo.com/foodmania
+#EXTINF:-1,Chef Master TV
+http://streaming.exemplo.com/chefmaster
+#EXTINF:-1,Sinuca Brasil TV
+http://streaming.exemplo.com/sinucabrasil
+#EXTINF:-1,Bilhar Pro TV
+http://streaming.exemplo.com/bilharpro
+#EXTINF:-1,Toró TV Notícias
+http://streaming.exemplo.com/toronoticias
+#EXTINF:-1,Toró TV Sports
+http://streaming.exemplo.com/torosports
+#EXTINF:-1,Câmera Times NYC
+http://streaming.exemplo.com/camnyctimes
+#EXTINF:-1,Câmera Big Ben Londres
+http://streaming.exemplo.com/cambigben
+#EXTINF:-1,Câmera Shibuya Tokyo
+http://streaming.exemplo.com/camshibuya
+#EXTINF:-1,Câmera Opera Sydney
+http://streaming.exemplo.com/camopera
+#EXTINF:-1,Game TV Live
+http://streaming.exemplo.com/gametvlive
+#EXTINF:-1,Esports Arena
+http://streaming.exemplo.com/esportsarena
+#EXTINF:-1,Futebol Live 3
+http://streaming.exemplo.com/futebollive3
+#EXTINF:-1,Futebol Live 4
+http://streaming.exemplo.com/futebollive4
+#EXTINF:-1,Futebol Internacional 3
+http://streaming.exemplo.com/futebolint3
+#EXTINF:-1,Desenhos Cartoon Mania
+http://streaming.exemplo.com/cartoonmania
+#EXTINF:-1,Desenhos Toon Kids
+http://streaming.exemplo.com/toonkids
+#EXTINF:-1,Filmes HD Mania
+http://streaming.exemplo.com/filmeshdmania
+#EXTINF:-1,Filmes Ação Mania
+http://streaming.exemplo.com/filmesacaomania
+#EXTINF:-1,Luta Livre Pro
+http://streaming.exemplo.com/lutalivrepro
+#EXTINF:-1,Kickboxing Mania
+http://streaming.exemplo.com/kickboxingmania
+#EXTINF:-1,Academia Total Pro
+http://streaming.exemplo.com/academiatotalpro
+#EXTINF:-1,Fitness Pro Live
+http://streaming.exemplo.com/fitnessprolive
+#EXTINF:-1,Natureza Extrema Live
+http://streaming.exemplo.com/naturezaextremalive
+#EXTINF:-1,Natureza Brasil Live
+http://streaming.exemplo.com/naturezabrasillive
+#EXTINF:-1,Miami Fashion Life
+http://streaming.exemplo.com/miamifashionlife
+#EXTINF:-1,Miami News 24h
+http://streaming.exemplo.com/miaminews24h
+#EXTINF:-1,Food TV Mania
+http://streaming.exemplo.com/foodtvmania
+#EXTINF:-1,Culinária Master TV
+http://streaming.exemplo.com/culinariamaster
+#EXTINF:-1,Sinuca Pro Live
+http://streaming.exemplo.com/sinucaprolive
+#EXTINF:-1,Bilhar Master TV
+http://streaming.exemplo.com/bilharmaster
+#EXTINF:-1,Toró TV Ao Vivo
+http://streaming.exemplo.com/toroaovivo
+#EXTINF:-1,Câmera Rio Live
+http://streaming.exemplo.com/camriolive
+#EXTINF:-
+#EXTINF:-1,Músicas 24h Pop
+http://streaming.exemplo.com/musicas24hpop
+#EXTINF:-1,Músicas 24h Rock
+http://streaming.exemplo.com/musicas24hrock
+#EXTINF:-1,Trapalhões 24h
+http://streaming.exemplo.com/os-trapalhoes24h
+#EXTINF:-1,Trapalhões Clássicos
+http://streaming.exemplo.com/trapalhoesclassicos
+#EXTINF:-1,Cursos Online TV
+http://streaming.exemplo.com/cursosonline
+#EXTINF:-1,Cursos Profissionais
+http://streaming.exemplo.com/cursosprof
+#EXTINF:-1,Eurosports 1
+http://streaming.exemplo.com/eurosports1
+#EXTINF:-1,Eurosports 2
+http://streaming.exemplo.com/eurosports2
+#EXTINF:-1,Esporte Ao Vivo
+http://streaming.exemplo.com/esporteaovivo
+#EXTINF:-1,Esporte HD
+http://streaming.exemplo.com/esportehd
+#EXTINF:-1,Caça e Aventura
+http://streaming.exemplo.com/cacaaventura
+#EXTINF:-1,Caça Brasil
+http://streaming.exemplo.com/cacabrazil
+#EXTINF:-1,Pesca e Lazer
+http://streaming.exemplo.com/pescaelazer
+#EXTINF:-1,Pesca Pro TV
+http://streaming.exemplo.com/pescapro
+#EXTINF:-1,Gospel TV
+http://streaming.exemplo.com/gospeltv
+#EXTINF:-1,Gospel HD
+http://streaming.exemplo.com/gospelhd
+#EXTINF:-1,Leilão Ao Vivo
+http://streaming.exemplo.com/leilaoaovivo
+#EXTINF:-1,Leilão Online
+http://streaming.exemplo.com/leilaoonline
+#EXTINF:-1,Viagens Mundo TV
+http://streaming.exemplo.com/viagensmundo
+#EXTINF:-1,Viagens Brasil TV
+http://streaming.exemplo.com/viagensbrasil
+#EXTINF:-1,Construção e Reformas
+http://streaming.exemplo.com/construcaoreformas
+#EXTINF:-1,Construção Total TV
+http://streaming.exemplo.com/construcaototal
+#EXTINF:-1,Jardim e Paisagismo
+http://streaming.exemplo.com/jardimpaisagismo
+#EXTINF:-1,Jardim Pro TV
+http://streaming.exemplo.com/jardimpro
+#EXTINF:-1,Reforma e Decoração
+http://streaming.exemplo.com/reformadec
+#EXTINF:-1,Reforma Pro TV
+http://streaming.exemplo.com/reformapro
+#EXTINF:-1,Piscina e Lazer
+http://streaming.exemplo.com/piscinaelazer
+#EXTINF:-1,Piscina Pro TV
+http://streaming.exemplo.com/piscinapro
+#EXTINF:-1,Animal TV
+http://streaming.exemplo.com/animaltv
+#EXTINF:-1,Animais Selvagens
+http://streaming.exemplo.com/animaiselvagens
+#EXTINF:-1,Músicas Clássicas 24h
+http://streaming.exemplo.com/musicasclassicas24h
+#EXTINF:-1,Músicas Eletrônicas 24h
+http://streaming.exemplo.com/musicas24heletronica
+#EXTINF:-1,Trapalhões Kids 24h
+http://streaming.exemplo.com/trapalhoeskids
+#EXTINF:-1,Trapalhões Família
+http://streaming.exemplo.com/trapalhoesfamilia
+#EXTINF:-1,Cursos Técnicos TV
+http://streaming.exemplo.com/cursostecnicos
+#EXTINF:-1,Cursos Prof TV
+http://streaming.exemplo.com/cursosprotv
+#EXTINF:-1,Eurosports Esporte 1
+http://streaming.exemplo.com/eurosportse1
+#EXTINF:-1,Eurosports Esporte 2
+http://streaming.exemplo.com/eurosportse2
+#EXTINF:-1,Esporte Radical
+http://streaming.exemplo.com/esporteradical
+#EXTINF:-1,Esporte HD Pro
+http://streaming.exemplo.com/esportehdpro
+#EXTINF:-1,Caça e Pesca TV
+http://streaming.exemplo.com/cacaepesca
+#EXTINF:-1,Caça Pesca Brasil
+http://streaming.exemplo.com/cacapescabrasil
+#EXTINF:-1,Pesca Extrema TV
+http://streaming.exemplo.com/pescaextrema
+#EXTINF:-1,Gospel Internacional
+http://streaming.exemplo.com/gospelint
+#EXTINF:-1,Gospel HD Pro
+http://streaming.exemplo.com/gospelhdpro
+#EXTINF:-1,Leilão HD
+http://streaming.exemplo.com/leilaoHD
+#EXTINF:-1,Leilão Internacional
+http://streaming.exemplo.com/leilaoint
+#EXTINF:-1,Viagens HD
+http://streaming.exemplo.com/viagenshd
+#EXTINF:-1,Viagens Pro TV
+http://streaming.exemplo.com/viagenspro
+#EXTINF:-1,Construção HD
+http://streaming.exemplo.com/construcaoHD
+#EXTINF:-1,Construção Pro
+http://streaming.exemplo.com/construcaopro
+#EXTINF:-1,Variedades TV
+http://streaming.exemplo.com/variedades
+#EXTINF:-1,Variedades HD
+http://streaming.exemplo.com/variedadeshd
+#EXTINF:-1,Desfiles Fashion TV
+http://streaming.exemplo.com/desfilesfashion
+#EXTINF:-1,Desfiles Brasil
+http://streaming.exemplo.com/desfilesbrasil
+#EXTINF:-1,Escolinha do Professor Raimundo 24h
+http://streaming.exemplo.com/escolinha24h
+#EXTINF:-1,Escolinha Clássica
+http://streaming.exemplo.com/escolinhaclassica
+#EXTINF:-1,Filmes Antigos 24h
+http://streaming.exemplo.com/filmesantigos24h
+#EXTINF:-1,Filmes Clássicos HD
+http://streaming.exemplo.com/filmesclassicoshd
+#EXTINF:-1,Praias do Mundo TV
+http://streaming.exemplo.com/praiasdomundo
+#EXTINF:-1,Praias Brasil TV
+http://streaming.exemplo.com/praiasbrasil
+#EXTINF:-1,Turismo Mundial
+http://streaming.exemplo.com/turismomundial
+#EXTINF:-1,Turismo Brasil
+http://streaming.exemplo.com/turismobrasil
+#EXTINF:-1,Hotéis & Resorts TV
+http://streaming.exemplo.com/hoteisresorts
+#EXTINF:-1,Hotéis Brasil TV
+http://streaming.exemplo.com/hoteisbrasil
+#EXTINF:-1,Séries HD 24h
+http://streaming.exemplo.com/serieshd24h
+#EXTINF:-1,Séries Clássicas
+http://streaming.exemplo.com/seriesclassicas
+#EXTINF:-1,Hip-Hop TV
+http://streaming.exemplo.com/hiphoptv
+#EXTINF:-1,Hip-Hop Brasil
+http://streaming.exemplo.com/hiphopbrasil
+#EXTINF:-1,Black Music 24h
+http://streaming.exemplo.com/blackmusic24h
+#EXTINF:-1,Black Culture TV
+http://streaming.exemplo.com/blackculture
+#EXTINF:-1,Black Hits HD
+http://streaming.exemplo.com/blackhits
+#EXTINF:-1,Variedades HD 2
+http://streaming.exemplo.com/variedades2
+#EXTINF:-1,Variedades Mundo
+http://streaming.exemplo.com/variedadesmundo
+#EXTINF:-1,Desfiles Internacional
+http://streaming.exemplo.com/desfilesint
+#EXTINF:-1,Desfiles HD
+http://streaming.exemplo.com/desfileshd
+#EXTINF:-1,Escolinha do Professor Raimundo HD
+http://streaming.exemplo.com/escolinhahd
+#EXTINF:-1,Filmes Antigos HD
+http://streaming.exemplo.com/filmesantigoshd
+#EXTINF:-1,Filmes Clássicos Mania
+http://streaming.exemplo.com/filmesclassicosmania
+#EXTINF:-1,Praias HD 24h
+http://streaming.exemplo.com/praiashd24h
+#EXTINF:-1,Praias Brasil HD
+http://streaming.exemplo.com/praiasbrasilhd
+#EXTINF:-1,Turismo HD
+http://streaming.exemplo.com/turismohd
+#EXTINF:-1,Turismo Pro TV
+http://streaming.exemplo.com/turismopro
+#EXTINF:-1,Hotéis HD 24h
+http://streaming.exemplo.com/hoteishd24h
+#EXTINF:-1,Hotéis Clássicos
+http://streaming.exemplo.com/hoteisclassicos
+#EXTINF:-1,Séries Mania TV
+http://streaming.exemplo.com/seriesmania
+#EXTINF:-1,Séries HD Pro
+http://streaming.exemplo.com/serieshdpro
+#EXTINF:-1,Hip-Hop Hits
+http://streaming.exemplo.com/hiphophits
+#EXTINF:-1,Hip-Hop Clássico
+http://streaming.exemplo.com/hiphopclassico
+#EXTINF:-1,Black Music Pro
+http://streaming.exemplo.com/blackmusicpro
+#EXTINF:-1,Black Hits 24h
+http://streaming.exemplo.com/blackhits24h
+#EXTINF:-1,Black Culture HD
+http://streaming.exemplo.com/blackculturehd
+#EXTINF:-1,Variedades Internacional
+http://streaming.exemplo.com/variedadesint
+#EXTINF:-1,Variedades Brasil 24h
+http://streaming.exemplo.com/variedadesbr24h
+#EXTINF:-1,Desfiles Mania TV
+http://streaming.exemplo.com/desfilesmania
+#EXTINF:-1,Desfiles Brasil HD
+http://streaming.exemplo.com/desfilesbrasilhd
+#EXTINF:-1,Escolinha do Professor Raimundo Mania
+http://streaming.exemplo.com/escolinhamania
+#EXTINF:-1,Filmes Antigos Mania
+http://streaming.exemplo.com/filmesantigosmania
+#EXTINF:-1,Praias Mania TV
+http://streaming.exemplo.com/praiasmania
+#EXTINF:-1,Turismo Mania TV
+http://streaming.exemplo.com/turismomania
+#EXTINF:-1,Hotéis Mania TV
+http://streaming.exemplo.com/hoteismania
+#EXTINF:-1,Séries Mania HD
+http://streaming.exemplo.com/seriesmaniahd
+#EXTINF:-1,Hip-Hop Mania TV
+http://streaming.exemplo.com/hiphopmania
+#EXTINF:-1,Black Mania TV
+http://streaming.exemplo.com/blackmania
+#EXTINF:-1,Filmes Atuais 24h
+http://streaming.exemplo.com/filmesatuais24h
+#EXTINF:-1,Filmes HD Atuais
+http://streaming.exemplo.com/filmeshdatuais
+#EXTINF:-1,Séries Atuais 24h
+http://streaming.exemplo.com/seriesatuais24h
+#EXTINF:-1,Séries HD Atuais
+http://streaming.exemplo.com/serieshdatuais
+#EXTINF:-1,Japão TV Anime
+http://streaming.exemplo.com/japaoanime
+#EXTINF:-1,Japão Cultura TV
+#EXTINF:-1,Filmes Atuais 24h
+http://streaming.exemplo.com/filmesatuais24h
+#EXTINF:-1,Filmes HD Atuais
+http://streaming.exemplo.com/filmeshdatuais
+#EXTINF:-1,Séries Atuais 24h
+http://streaming.exemplo.com/seriesatuais24h
+#EXTINF:-1,Séries HD Atuais
+http://streaming.exemplo.com/serieshdatuais
+#EXTINF:-1,Japão TV Anime
+http://streaming.exemplo.com/japaoanime
+#EXTINF:-1,Japão Cultura TV
+http://streaming.exemplo.com/japaocultura
+#EXTINF:-1,Japão Notícias
+http://streaming.exemplo.com/japaonews
+#EXTINF:-1,Japão Filmes TV
+http://streaming.exemplo.com/japaofilmes
+#EXTINF:-1,EUA TV News
+http://streaming.exemplo.com/euaTVnews
+#EXTINF:-1,EUA Filmes 24h
+http://streaming.exemplo.com/euaFilmes24h
+#EXTINF:-1,EUA Séries HD
+http://streaming.exemplo.com/euaSeriesHD
+#EXTINF:-1,EUA Cultura TV
+http://streaming.exemplo.com/euaCultura
+#EXTINF:-1,Cine HD 24h
+http://streaming.exemplo.com/cinehd24h
+#EXTINF:-1,Cine Mania TV
+http://streaming.exemplo.com/cinemania
+#EXTINF:-1,Cine Clássico HD
+http://streaming.exemplo.com/cineclassico
+#EXTINF:-1,Filmes Ação Atuais
+http://streaming.exemplo.com/filmesacaoatuais
+#EXTINF:-1,Filmes Drama Atuais
+http://streaming.exemplo.com/filmesdramaatuais
+#EXTINF:-1,Séries Comédia Atuais
+http://streaming.exemplo.com/seriescomediaatuais
+#EXTINF:-1,Séries Drama Atuais
+http://streaming.exemplo.com/seriesdramaatuais
+#EXTINF:-1,Japão Anime 24h
+http://streaming.exemplo.com/japaoanime24h
+#EXTINF:-1,Japão Filmes HD
+http://streaming.exemplo.com/japaofilmesHD
+#EXTINF:-1,Japão Cultura 24h
+http://streaming.exemplo.com/japaocultura24h
+#EXTINF:-1,Japão Notícias HD
+http://streaming.exemplo.com/japaonewsHD
+#EXTINF:-1,EUA Filmes Mania
+http://streaming.exemplo.com/euafilmesmania
+#EXTINF:-1,EUA Séries Mania
+http://streaming.exemplo.com/euaseriesmania
+#EXTINF:-1,EUA Cultura HD
+http://streaming.exemplo.com/euaculturahd
+#EXTINF:-1,Cine Ação HD
+http://streaming.exemplo.com/cineacao
+#EXTINF:-1,Cine Drama HD
+http://streaming.exemplo.com/cinedrama
+#EXTINF:-1,Cine Romance HD
+http://streaming.exemplo.com/cineromance
+#EXTINF:-1,Filmes Atuais HD 2
+http://streaming.exemplo.com/filmesatuais2
+#EXTINF:-1,Séries Atuais HD 2
+http://streaming.exemplo.com/seriesatuais2
+#EXTINF:-1,Japão Pop TV
+http://streaming.exemplo.com/japaopop
+#EXTINF:-1,Japão Música TV
+http://streaming.exemplo.com/japaomusica
+#EXTINF:-1,Japão Notícias Mania
+http://streaming.exemplo.com/japaonewsmania
+#EXTINF:-1,EUA TV Mania
+http://streaming.exemplo.com/euamania
+#EXTINF:-1,EUA Notícias HD
+http://streaming.exemplo.com/euanewsHD
+#EXTINF:-1,EUA Séries Mania HD
+http://streaming.exemplo.com/euaseriesHD
+#EXTINF:-1,Cine Mania HD
+http://streaming.exemplo.com/cinemaniaHD
+#EXTINF:-1,Cine Filmes 24h
+http://streaming.exemplo.com/cinefilmes24h
+#EXTINF:-1,Cine Séries 24h
+http://streaming.exemplo.com/cineseries24h
+#EXTINF:-1,Filmes Atuais Mania
+http://streaming.exemplo.com/filmesatuaismania
+#EXTINF:-1,Séries Atuais Mania
+http://streaming.exemplo.com/seriesatuaismania
+#EXTINF:-1,Japão Cultura Mania
+http://streaming.exemplo.com/japaoculturamania
+#EXTINF:-1,Japão Notícias Mania
+http://streaming.exemplo.com/japaonewsmania
+#EXTINF:-1,EUA Cultura Mania
+http://streaming.exemplo.com/euaculturamania
+#EXTINF:-1,EUA Filmes Mania HD
+http://streaming.exemplo.com/euafilmesmaniaHD
+#EXTINF:-1,Cine HD Mania
+http://streaming.exemplo.com/cinehdmania
+#EXTINF:-1,Cine Clássico Mania
+http://streaming.exemplo.com/cineclassicomania
+#EXTINF:-1,Cine Filmes Mania HD
+http://streaming.exemplo.com/cinefilmesmaniaHD
+#EXTINF:-1,Cine Séries Mania HD
+http://streaming.exemplo.com/cineseriesmaniaHD
+#EXTINF:-1,Cine Ação Mania HD
+http://streaming.exemplo.com/cineacaomania
+==== Luta ====
+
+#EXTINF:-1,Luta MMA TV http://streaming.exemplo.com/lutamma #EXTINF:-1,Boxe TV http://streaming.exemplo.com/boxetv #EXTINF:-1,Luta Livre TV http://streaming.exemplo.com/lutalivre #EXTINF:-1,Kickboxing TV http://streaming.exemplo.com/kickboxing #EXTINF:-1,Luta Pro TV http://streaming.exemplo.com/lutapro
+
+==== Desenhos 24h ====
+
+#EXTINF:-1,Desenhos Kids 24h http://streaming.exemplo.com/desenhos24h #EXTINF:-1,Cartoon Mania 24h http://streaming.exemplo.com/cartoonmania #EXTINF:-1,Toon World 24h http://streaming.exemplo.com/toonworld24h #EXTINF:-1,Desenhos Infantis HD http://streaming.exemplo.com/desenhosinf #EXTINF:-1,Desenhos Cartoon Mania http://streaming.exemplo.com/cartoonmania
+
+==== Filmes 24h e Filmes atuais ====
+
+#EXTINF:-1,Filmes HD 24h http://streaming.exemplo.com/filmeshd24h #EXTINF:-1,Filmes Atuais 24h http://streaming.exemplo.com/filmesatuais24h #EXTINF:-1,Filmes Ação Atuais http://streaming.exemplo.com/filmesacaoatuais #EXTINF:-1,Filmes Drama Atuais http://streaming.exemplo.com/filmesdramaatuais #EXTINF:-1,Filmes Clássicos HD http://streaming.exemplo.com/filmesclassicoshd
+
+==== Séries atuais e clássicas ====
+
+#EXTINF:-1,Séries HD 24h http://streaming.exemplo.com/serieshd24h #EXTINF:-1,Séries Atuais 24h http://streaming.exemplo.com/seriesatuais24h #EXTINF:-1,Séries Clássicas http://streaming.exemplo.com/seriesclassicas #EXTINF:-1,Séries Comédia Atuais http://streaming.exemplo.com/seriescomediaatuais #EXTINF:-1,Séries Drama Atuais http://streaming.exemplo.com/seriesdramaatuais
+
+==== Academia / Fitness ====
+
+#EXTINF:-1,Academia Fitness TV http://streaming.exemplo.com/academiafitness #EXTINF:-1,Fitness Life TV http://streaming.exemplo.com/fitnesslife #EXTINF:-1,Academia Total http://streaming.exemplo.com/academiatotal #EXTINF:-1,Fitness Pro TV http://streaming.exemplo.com/fitnesspro #EXTINF:-1,Academia Pro http://streaming.exemplo.com/academiapro
+
+==== Natureza ====
+
+#EXTINF:-1,Natureza e Vida http://streaming.exemplo.com/natureza #EXTINF:-1,Natureza Selvagem http://streaming.exemplo.com/naturezaselvagem #EXTINF:-1,Natureza Extrema http://streaming.exemplo.com/naturezaextrema #EXTINF:-1,Natureza Brasil http://streaming.exemplo.com/naturezabrasil #EXTINF:-1,Animal TV http://streaming.exemplo.com/animaltv
+
+==== Miami TV ====
+
+#EXTINF:-1,Miami TV http://streaming.exemplo.com/miamitv #EXTINF:-1,Miami Lifestyle http://streaming.exemplo.com/miamilifestyle #EXTINF:-1,Miami Fashion TV http://streaming.exemplo.com/miamifashion #EXTINF:-1,Miami News TV http://streaming.exemplo.com/miaminews #EXTINF:-1,Miami Life TV http://streaming.exemplo.com/miamilife
+
+==== Food ====
+
+#EXTINF:-1,Food Network Brasil http://streaming.exemplo.com/foodnetwork #EXTINF:-1,MasterChef TV http://streaming.exemplo.com/masterchef #EXTINF:-1,Food TV 24h http://streaming.exemplo.com/foodtv24 #EXTINF:-1,Culinária Internacional http://streaming.exemplo.com/culinaria #EXTINF:-1,Food
+
+
